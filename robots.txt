@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://LPMzhuo.github.io/jinggang-oracle/sitemap.xml

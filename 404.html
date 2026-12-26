@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-TW" data-theme="shrine">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>京港小占 · 東方易經哲學與決策沉思</title>
+    <meta
+      name="description"
+      content="以典藏級東方水墨美學呈現《周易》六十四卦、銅錢起卦、梅花易數、後天八卦羅盤與本地沉思手札，提供安靜、純粹且零追蹤的哲學思辨空間。"
+    />
+    <meta name="theme-color" content="#09080A" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="JingGang Oracle · 京港小占" />
+    <meta property="og:title" content="JingGang Oracle · 京港小占 — Eastern I Ching Philosophy & Reflection" />
+    <meta
+      property="og:description"
+      content="Explore all 64 hexagrams of the Book of Changes, Three-Coin casting, Plum Blossom numerology, interactive Bagua compass, and a private local-first reflection journal."
+    />
+    <meta property="og:image" content="/jinggang-oracle/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="JingGang Oracle · 京港小占" />
+    <meta
+      name="twitter:description"
+      content="Eastern I Ching Philosophy, Decision Reflection & Cultural Aesthetics. Local-first, zero tracking, offline ready."
+    />
+    <meta name="twitter:image" content="/jinggang-oracle/og-cover.png" />
+
+    <!-- PWA & Icons -->
+    <link rel="manifest" href="/jinggang-oracle/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/jinggang-oracle/icons/icon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/jinggang-oracle/icons/apple-touch-icon.png" />
+
+    <!-- Pre-paint theme & locale sync (prevents FOUC) -->
+    <script>
+      document.documentElement.setAttribute('data-theme', 'shrine');
+      try {
+        var savedLocale = localStorage.getItem('jinggang_oracle_locale');
+        if (savedLocale === 'zh-TW' || savedLocale === 'zh-CN' || savedLocale === 'en') {
+          document.documentElement.setAttribute('lang', savedLocale);
+        }
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/jinggang-oracle/assets/index-BnnRxOv-.js"></script>
+    <link rel="modulepreload" crossorigin href="/jinggang-oracle/assets/vendor-react-CI6SGl1L.js">
+    <link rel="modulepreload" crossorigin href="/jinggang-oracle/assets/data-hexagrams-DDn-DO8W.js">
+    <link rel="modulepreload" crossorigin href="/jinggang-oracle/assets/vendor-icons-CZQnUrmr.js">
+    <link rel="stylesheet" crossorigin href="/jinggang-oracle/assets/index-Bf1cVyTZ.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

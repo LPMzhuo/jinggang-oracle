@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="JingGang Oracle">
+  <defs>
+    <radialGradient id="bgGlow512" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#1E1C18" />
+      <stop offset="100%" stop-color="#0B0B0D" />
+    </radialGradient>
+    <linearGradient id="goldGrad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6CE88" />
+      <stop offset="50%" stop-color="#C9A84C" />
+      <stop offset="100%" stop-color="#9E7C2F" />
+    </linearGradient>
+    <linearGradient id="cinnabar512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC4836" />
+      <stop offset="100%" stop-color="#9E2B1E" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="url(#bgGlow512)" />
+  <rect x="28" y="28" width="456" height="456" rx="72" fill="none" stroke="url(#goldGrad512)" stroke-width="3" opacity="0.72" />
+  <rect x="44" y="44" width="424" height="424" rx="60" fill="none" stroke="url(#goldGrad512)" stroke-width="1.2" opacity="0.38" />
+
+  <circle cx="256" cy="256" r="168" fill="none" stroke="url(#goldGrad512)" stroke-width="1.6" opacity="0.35" />
+  <circle cx="256" cy="256" r="146" fill="none" stroke="url(#goldGrad512)" stroke-width="1" stroke-dasharray="4 8" opacity="0.45" />
+
+  <g stroke="#C9A84C" stroke-width="2.6" stroke-linecap="round" opacity="0.78">
+    <line x1="256" y1="74" x2="256" y2="96" />
+    <line x1="256" y1="416" x2="256" y2="438" />
+    <line x1="74" y1="256" x2="96" y2="256" />
+    <line x1="416" y1="256" x2="438" y2="256" />
+    <line x1="127" y1="127" x2="143" y2="143" />
+    <line x1="369" y1="369" x2="385" y2="385" />
+    <line x1="385" y1="127" x2="369" y2="143" />
+    <line x1="143" y1="369" x2="127" y2="385" />
+  </g>
+
+  <g transform="translate(256, 256)">
+    <circle r="110" fill="#141418" stroke="url(#goldGrad512)" stroke-width="3.5" />
+    <path d="M 0,-106 A 106,106 0 0,1 0,106 A 53,53 0 0,0 0,0 A 53,53 0 0,1 0,-106 Z" fill="#F2ECE1" />
+    <path d="M 0,-106 A 106,106 0 0,0 0,106 A 53,53 0 0,0 0,0 A 53,53 0 0,1 0,-106 Z" fill="#111115" />
+    <circle cx="0" cy="-53" r="14" fill="#111115" />
+    <circle cx="0" cy="53" r="14" fill="#F2ECE1" />
+    <circle r="106" fill="none" stroke="url(#goldGrad512)" stroke-width="1.5" opacity="0.65" />
+  </g>
+
+  <g fill="url(#goldGrad512)" opacity="0.88">
+    <rect x="82" y="88" width="44" height="5" rx="2.5" />
+    <rect x="82" y="99" width="44" height="5" rx="2.5" />
+    <rect x="82" y="110" width="44" height="5" rx="2.5" />
+  </g>
+
+  <g transform="translate(364, 364)">
+    <rect x="0" y="0" width="66" height="66" rx="10" fill="url(#cinnabar512)" />
+    <rect x="5" y="5" width="56" height="56" rx="7" fill="none" stroke="#F2ECE1" stroke-width="1.4" opacity="0.6" />
+    <g fill="none" stroke="#F2ECE1" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="20" y="15" width="26" height="15" rx="2" />
+      <line x1="20" y1="22.5" x2="46" y2="22.5" />
+      <line x1="18" y1="36" x2="48" y2="36" />
+      <path d="M 27,36 L 19,50" />
+      <path d="M 39,36 L 31,51" />
+      <path d="M 46,36 L 44,50" />
+    </g>
+  </g>
+</svg>
